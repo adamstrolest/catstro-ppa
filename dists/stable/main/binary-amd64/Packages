@@ -76,11 +76,11 @@ Architecture: all
 Version: 1.1.0
 Depends: python3, python3-tk, tk, dconf-cli, plank
 Filename: pool/main/c/catstro-tools/catstro-tools_1.1.0_all.deb
-Size: 4876
-MD5sum: 67c7b099078e802ac8eab21a6a1cc732
-SHA1: 634d98696277353d071d494244c4497cc16021d3
-SHA256: 39e5b3e7d70f54df912326732926dfa6c81e73d2cf34b5525eaa55e532c46b63
-SHA512: eadd937d363d4647d3b9ca33fa5b1167d2cb0fbb65e5f9a9082795f63f1cc6b604f1d990b48578597aa87bd3f0cfec30c68ea8bb25cc5cdc277c27abcfd37859
+Size: 4874
+MD5sum: 1462b39f6b80979dbd951ba3db3a4892
+SHA1: 68fdd73220e6a09de17d386cf9c5d1b652272f76
+SHA256: ccdb44afe49e34e62c3fcdfad65bb840412f543af9bf3b4343d915ee825d00a9
+SHA512: 08cfcabad2011ba197700f9f2642b3635585a83556fb2ef02a8ff5b062e689d709851aebbfb5b8e0db938c5c44b90def7993c821c5c7732270f762317880f94d
 Description: CATstro office hub and theme changer
  CATstro Office Hub - install alternative office suites
  CATstro Theme Changer - switch Xfce themes, apply Plank docks via dconf
