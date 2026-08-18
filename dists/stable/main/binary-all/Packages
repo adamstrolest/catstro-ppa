@@ -1,0 +1,52 @@
+Package: catstro-desktop
+Priority: optional
+Section: x11
+Maintainer: CATstro <adamstrolest@users.noreply.github.com>
+Architecture: all
+Version: 1.0.0
+Depends: python3, python3-gi, gir1.2-gtk-3.0, xfce4
+Recommends: catstro-tools
+Filename: pool/main/c/catstro-desktop/catstro-desktop_1.0.0_all.deb
+Size: 4376020
+MD5sum: 605aaeb71ccec623989d645bb6a620e9
+SHA1: 27e425388d73bf0d4f6f1e77663f02e3170882f2
+SHA256: 84dc5398939d6ac96bd0cb5c3a7482b8804d2cbaad922853352f213cf796be78
+SHA512: a5acd3fb4f2542db09216c29d9b9427ff0498dee31d0ba40dca1bec83aaadbd948bf1db74eb691a6e82b97eb6bf058c1590935928315b9f2d1d9014cb80be129
+Description: CATstro desktop branding and welcome
+ CATstro welcome dialog, wallpapers, Xfce themes and branding.
+ Includes the CATstro office hub and theme changer desktop entries.
+
+Package: catstro-full-kit
+Priority: optional
+Section: metapackages
+Maintainer: CATstro <adamstrolest@users.noreply.github.com>
+Architecture: all
+Version: 1.0.0
+Depends: catstro-tools, catstro-desktop
+Filename: pool/main/c/catstro-full-kit/catstro-full-kit_1.0.0_all.deb
+Size: 608
+MD5sum: 622f79a3904509bef3c7acce448f373c
+SHA1: ed9d967560899fc7c40cc79273a829b4e1b15d29
+SHA256: e603e6678b24e65c7a7c737ed6dfec410cc8140dc1127e57c3e7f39e664bd63a
+SHA512: 8a2ac83d455108dd10959fb8a4e498e4a1b90d4b2faef1b20233d47c89cf1bd6b9eb5988f8f54e37c89a4b98865b17429a27e38a98285badb1fcf5c2f8c9f2d0
+Description: CATstro full kit metapackage
+ Installs the complete CATstro toolset: office hub, theme changer,
+ welcome dialog, wallpapers and themes.
+
+Package: catstro-tools
+Priority: optional
+Section: utils
+Maintainer: CATstro <adamstrolest@users.noreply.github.com>
+Architecture: all
+Version: 1.0.0
+Depends: python3, python3-tk, tk
+Filename: pool/main/c/catstro-tools/catstro-tools_1.0.0_all.deb
+Size: 4748
+MD5sum: 54ef537427a4dd8a6a09f53e690f5c22
+SHA1: 85c907556595c1231103404189b6096da8ec10ba
+SHA256: bdb42124d9a344d6cfc9ce19d9646bb3c80e08611e37661c4637e6d506909f6c
+SHA512: 585ac1ba87e3557065e4a7edb3b75481b9523b7622ec58a1a86e10fee9a6eadc071b0e5317a7904125cec71ad931c0cfec9d2ae003b82699f48574d2ed5a1bff
+Description: CATstro office hub and theme changer
+ CATstro Office Hub - install alternative office suites
+ CATstro Theme Changer - switch Xfce desktop themes
+
