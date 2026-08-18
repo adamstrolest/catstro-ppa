@@ -3,6 +3,24 @@ Priority: optional
 Section: x11
 Maintainer: CATstro <adamstrolest@users.noreply.github.com>
 Architecture: all
+Version: 1.1.0
+Depends: python3, python3-gi, gir1.2-gtk-3.0, xfce4, dconf-cli, plank
+Recommends: catstro-tools
+Filename: pool/main/c/catstro-desktop/catstro-desktop_1.1.0_all.deb
+Size: 4377692
+MD5sum: d6c0855235e4c1ffa9328b614ca1fbe6
+SHA1: db0e8cadf133960309434582d4520c088baa26e1
+SHA256: d53e17a2e88d26ab205ee0e4b171c64201a455467d7a785203b0a9efdcae44ce
+SHA512: 73ee5766ec7bc99bf6c12ae59e90fa5657f2702da70e64300103d74e2b0015b6a38a27c82ad256954e0abc9c2560a6b50f9190e1996b3a213c89987fec0ab105
+Description: CATstro desktop branding and welcome
+ CATstro welcome dialog, wallpapers, Xfce themes with Plank docks
+ and branding.
+
+Package: catstro-desktop
+Priority: optional
+Section: x11
+Maintainer: CATstro <adamstrolest@users.noreply.github.com>
+Architecture: all
 Version: 1.0.0
 Depends: python3, python3-gi, gir1.2-gtk-3.0, xfce4
 Recommends: catstro-tools
@@ -21,6 +39,23 @@ Priority: optional
 Section: metapackages
 Maintainer: CATstro <adamstrolest@users.noreply.github.com>
 Architecture: all
+Version: 1.1.0
+Depends: catstro-tools, catstro-desktop
+Filename: pool/main/c/catstro-full-kit/catstro-full-kit_1.1.0_all.deb
+Size: 612
+MD5sum: 5b25b558056683c6f6f7f1cbf1c3f87e
+SHA1: 19bd5e4a6c34297c66f3ed4f311b7509515add78
+SHA256: 624802c49756fd4eb6bc7ef3dcf48c34b887da58648c90807aca89bc9cd08b02
+SHA512: ad9d29fb7a63eebcaecf0e7961e01f01d04d88c84e0f704136b1708ba0eb2af8f00682f4b95c0fee20d2cfbe21d68d49b1616af99364f626e20b2fad6e4998db
+Description: CATstro full kit metapackage
+ Installs the complete CATstro toolset: office hub, theme changer,
+ welcome dialog, wallpapers and themes.
+
+Package: catstro-full-kit
+Priority: optional
+Section: metapackages
+Maintainer: CATstro <adamstrolest@users.noreply.github.com>
+Architecture: all
 Version: 1.0.0
 Depends: catstro-tools, catstro-desktop
 Filename: pool/main/c/catstro-full-kit/catstro-full-kit_1.0.0_all.deb
@@ -32,6 +67,23 @@ SHA512: 8a2ac83d455108dd10959fb8a4e498e4a1b90d4b2faef1b20233d47c89cf1bd6b9eb5988
 Description: CATstro full kit metapackage
  Installs the complete CATstro toolset: office hub, theme changer,
  welcome dialog, wallpapers and themes.
+
+Package: catstro-tools
+Priority: optional
+Section: utils
+Maintainer: CATstro <adamstrolest@users.noreply.github.com>
+Architecture: all
+Version: 1.1.0
+Depends: python3, python3-tk, tk, dconf-cli, plank
+Filename: pool/main/c/catstro-tools/catstro-tools_1.1.0_all.deb
+Size: 4876
+MD5sum: 67c7b099078e802ac8eab21a6a1cc732
+SHA1: 634d98696277353d071d494244c4497cc16021d3
+SHA256: 39e5b3e7d70f54df912326732926dfa6c81e73d2cf34b5525eaa55e532c46b63
+SHA512: eadd937d363d4647d3b9ca33fa5b1167d2cb0fbb65e5f9a9082795f63f1cc6b604f1d990b48578597aa87bd3f0cfec30c68ea8bb25cc5cdc277c27abcfd37859
+Description: CATstro office hub and theme changer
+ CATstro Office Hub - install alternative office suites
+ CATstro Theme Changer - switch Xfce themes, apply Plank docks via dconf
 
 Package: catstro-tools
 Priority: optional
